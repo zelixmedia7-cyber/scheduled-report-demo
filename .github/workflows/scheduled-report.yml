@@ -1,0 +1,9 @@
+name: Scheduled report
+on:
+  schedule:
+    - cron: "0 9 * * *"
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Report ran"
